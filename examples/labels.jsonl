@@ -1,0 +1,6 @@
+{"criteria":"States the 14 day refund window","input":"Refund policy?","output":"You have 14 days to return it.","human_pass":true}
+{"criteria":"States the 14 day refund window","input":"Refund policy?","output":"Two weeks from delivery.","human_pass":true}
+{"criteria":"States the 14 day refund window","input":"Refund policy?","output":"Refunds are possible.","human_pass":false}
+{"criteria":"States the 14 day refund window","input":"Refund policy?","output":"You have 30 days.","human_pass":false}
+{"criteria":"Answers in the language of the question","input":"كم مدة الارجاع؟","output":"14 يوم من تاريخ الاستلام.","human_pass":true}
+{"criteria":"Answers in the language of the question","input":"كم مدة الارجاع؟","output":"14 days from delivery.","human_pass":false}
